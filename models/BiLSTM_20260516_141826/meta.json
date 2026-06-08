@@ -1,0 +1,28 @@
+{
+  "run_id": "BiLSTM_20260516_141826",
+  "model_type": "BiLSTM",
+  "metrics": {
+    "MAE": 5.394633769989014,
+    "RMSE": 6.438629643850765,
+    "MAPE": 115.64725494384766
+  },
+  "config": {
+    "lookback": 14,
+    "horizon": 7,
+    "target_col": "jumlah_tiket",
+    "feature_cols": [
+      "jumlah_tiket",
+      "dayofweek",
+      "bulan",
+      "akhir_pekan",
+      "libur_nasional",
+      "jumlah_tiket_lag1",
+      "jumlah_tiket_lag7",
+      "jumlah_tiket_ma7"
+    ],
+    "epochs": 50,
+    "batch_size": 32
+  },
+  "n_samples": 109,
+  "trained_at": "2026-05-16T14:18:26"
+}

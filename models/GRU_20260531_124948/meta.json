@@ -1,0 +1,28 @@
+{
+  "run_id": "GRU_20260531_124948",
+  "model_type": "GRU",
+  "metrics": {
+    "MAE": 5.356626033782959,
+    "RMSE": 9.351354865985455,
+    "MAPE": 116.84046936035156
+  },
+  "config": {
+    "lookback": 26,
+    "horizon": 8,
+    "target_col": "jumlah_tiket",
+    "feature_cols": [
+      "jumlah_tiket",
+      "dayofweek",
+      "bulan",
+      "akhir_pekan",
+      "libur_nasional",
+      "jumlah_tiket_lag1",
+      "jumlah_tiket_lag7",
+      "jumlah_tiket_ma7"
+    ],
+    "epochs": 50,
+    "batch_size": 32
+  },
+  "n_samples": 2339,
+  "trained_at": "2026-05-31T12:49:48"
+}
